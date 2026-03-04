@@ -1,0 +1,31 @@
+[tool.poetry]
+name = "flowmind"
+version = "0.1.0"
+description = "FlowMind: A lightweight visual AI workflow orchestration engine (Workflow as Code, but Visual)."
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+packages = [{ include = "flowmind" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+flask = "^3.0.0"
+celery = "^5.4.0"
+redis = "^5.0.0"
+sqlalchemy = "^2.0.0"
+psycopg2-binary = "^2.9.9"
+alembic = "^1.13.0"
+pydantic = "^2.7.0"
+python-dotenv = "^1.0.1"
+qdrant-client = "^1.9.0"
+requests = "^2.32.0"
+gunicorn = "^21.2.0"
+gevent = "^24.0.0"
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.0.0"
+ruff = "^0.5.0"
+pytest = "^8.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

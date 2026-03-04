@@ -1,0 +1,22 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="pyttsx3" />
+          <option value="SpeechRecognition" />
+          <option value="pyaudio" />
+          <option value="python-dotenv" />
+          <option value="PyQt6" />
+          <option value="openai" />
+          <option value="langchain" />
+          <option value="chromadb" />
+          <option value="opencv-python" />
+          <option value="mediapipe" />
+          <option value="numpy" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
